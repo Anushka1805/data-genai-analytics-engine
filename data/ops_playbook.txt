@@ -1,0 +1,4 @@
+Operations & Data Quality Playbook
+1. SLA Target: Standard fulfillment events should ideally complete under 30 seconds; events above 30 seconds are flagged for routing review.
+2. Data Validation: Every event must have a non-negative amount_usd and a valid status (completed, delayed, or failed) before loading into fact_operations.
+3. Reporting Cadence: Daily operational summaries aggregate total volume, average latency, and completion rate by region for stakeholder review.

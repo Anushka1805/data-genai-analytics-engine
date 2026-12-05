@@ -1,0 +1,42 @@
+[
+  {
+    "event_id": "EVT-101",
+    "region_code": "WEST",
+    "region_name": "Western Hub",
+    "event_type": "order_fulfillment",
+    "amount_usd": 1240.50,
+    "latency_sec": 18,
+    "status": "completed",
+    "notes": "Standard batch dispatch completed within SLA."
+  },
+  {
+    "event_id": "EVT-102",
+    "region_code": "NORTH",
+    "region_name": "Northern Hub",
+    "event_type": "order_fulfillment",
+    "amount_usd": 890.00,
+    "latency_sec": 42,
+    "status": "delayed",
+    "notes": "Traffic congestion delayed dispatch; rerouted via secondary corridor."
+  },
+  {
+    "event_id": "EVT-103",
+    "region_code": "WEST",
+    "region_name": "Western Hub",
+    "event_type": "refund_audit",
+    "amount_usd": 150.00,
+    "latency_sec": 9,
+    "status": "completed",
+    "notes": "Automated compliance check passed prior to settlement."
+  },
+  {
+    "event_id": "EVT-104",
+    "region_code": "SOUTH",
+    "region_name": "Southern Hub",
+    "event_type": "order_fulfillment",
+    "amount_usd": 2150.75,
+    "latency_sec": 24,
+    "status": "completed",
+    "notes": "High-value batch processed with zero schema or validation errors."
+  }
+]
